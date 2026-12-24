@@ -1,0 +1,2 @@
+<span class="badge bg-<?php echo e(['Paid' => 'success', 'Partial' => 'warning text-dark', 'Unpaid' => 'danger'][$status] ?? 'secondary'); ?>"><?php echo e($status); ?></span>
+<?php /**PATH C:\laragon\www\rent-app\resources\views/partials/status.blade.php ENDPATH**/ ?>
